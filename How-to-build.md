@@ -4,5 +4,5 @@
 # Preview in local
 `gitbook serve .`
 
-# Push master to remote if ready
+# Push master if wants update to live
 `git push origin master`
